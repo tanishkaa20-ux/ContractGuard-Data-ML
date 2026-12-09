@@ -4,121 +4,62 @@
 
 Project: ContractGuard
 Role: Data and ML Lead
+Repository: contractguard-data
+
+## Rules that always apply
+
+- Do not edit files inside `raw/`.
+- Do not open `raw/TEST_DO_NOT_OPEN/test.json` before phase D9.
+- Do not use the test split for training, validation, or tuning.
+- Keep original evidence offsets.
+- Do not drop negation or rewrite clause meaning.
+- Keep large raw datasets and model weights out of Git.
 
 ## Experiment Log
 
-### Entry 1
+### 9 December 2026 – Environment and downloads
 
-Date:
-Task:
-Dataset:
-Model:
-Python Version:
-Library Versions:
-Git Commit Hash:
-Actions Performed:
-Observations:
-Results:
+Python used for the Span NLI BERT environment: 3.8.10
 
+- PyTorch: 1.7.1+cpu
+- Transformers: 4.5.1
+- NumPy: 1.20.1
+- Scikit-learn: 0.24.1
+- Hugging Face Hub: 0.20.3
 
+Actions:
 
-\### Entry – Span NLI BERT Download
+- Span NLI BERT repository cloned from https://github.com/stanfordnlp/contract-nli-bert
+- Repository commit: `058c56fd62d56897bb4fcfbf1be71b17aee3a79c`
+- Pretrained weights downloaded from `nikotang/span-nli-bert-base`
+- Weight file size: `pytorch_model.bin` is 438,035,308 bytes
+- ContractNLI train and dev downloaded
+- Test annotations copied to `raw/TEST_DO_NOT_OPEN/` and left unread after that
+- CUAD v1 archive: `raw/cuad/CUAD_v1.zip`, 105.9 MB, MD5 `c38f490a984420b8a62600db401fafd5` (checksum matched)
+- CUAD extracted under `raw/cuad/CUAD_v1/` with `full_contract_pdf`, `full_contract_txt`, and `label_group_xlsx`
+- CUAD code repository commit: `67faa0e6023b04fcaae6cc09497ab00e5d63a2a2`
+- PolicyGuard PDF saved at `raw/references/PolicyGuard.pdf` (1,328,549 bytes, PDF signature checked)
+- Common Paper Mutual NDA v1.0 is in the sibling folder `Mutual-NDA`
 
+These weights have not yet been evaluated by us on dev. The `metrics.json` shipped with the model is the uploader's file, not our result.
 
+### 9 December 2026 – Audit of tasks D0 to D9
 
-Date: 09-12-2026
+Checked train and dev only. Test file was not opened.
 
-Task: Downloaded Span NLI BERT repository
+| File | Documents | Hypotheses |
+| --- | --- | --- |
+| `raw/contract-nli/train.json` | 423 | 17 |
+| `raw/contract-nli/dev.json` | 61 | 17 |
 
-Repository: https://github.com/stanfordnlp/contract-nli-bert
+The 17 hypothesis keys skip `nda-6`, `nda-9`, and `nda-14`. Several task-sheet NLI numbers do not match these keys. The corrected starter map is in the priority report. Duration is not a ContractNLI hypothesis. `nda-16` is return or destroy, not duration.
 
-Git Commit Hash: 058c56fd62d56897bb4fcfbf1be71b17aee3a79c
+Decision recorded the same day, before any flip result:
 
-Status: Successfully cloned
+- H1 signal: failed-flip error rate is at least 15 percentage points higher than passed-flip error rate, and both groups have at least 30 answers.
+- Flat: absolute gap under 5 percentage points.
+- Written in `notes/pilot_success_rule.md`.
 
+Working plan: finish a five-rule pipeline on ContractNLI dev (preprocess, baseline, atom map, flip and placebo, H1 and H2). Cut the unlabelled legal rules, the 10 to 15 extra NDAs, CUAD model training, and a full PolicyGuard or LLM rebuild. Details and research impact are in `reports/00_priority_plan.docx`.
 
-
-\## 9 December 2026 – Environment and Model Setup
-
-
-
-\- Python version: 3.8.10
-
-\- PyTorch: 1.7.1+cpu
-
-\- Transformers: 4.5.1
-
-\- NumPy: 1.20.1
-
-\- Scikit-learn: 0.24.1
-
-\- Hugging Face Hub: 0.20.3
-
-\- Span NLI BERT repository cloned.
-
-\- Repository commit: 058c56fd62d56897bb4fcfbf1be71b17aee3a79c
-
-\- Pretrained model downloaded from nikotang/span-nli-bert-base.
-
-\- Model weights verified: pytorch\_model.bin (438035308 bytes).
-
-\- ContractNLI train/dev downloaded and verified.
-
-\- Test annotations copied to raw/TEST\_DO\_NOT\_OPEN/ and protected.
-
-\- Transformers dependency-check compatibility adjustment documented.
-
-
-
-\## 9 December 2026 – CUAD Dataset and Repository
-
-
-
-\- Dataset: CUAD v1
-
-\- Source: https://zenodo.org/records/4595826
-
-\- Archive: CUAD\_v1.zip
-
-\- Archive size: 105.9 MB
-
-\- MD5 checksum: c38f490a984420b8a62600db401fafd5
-
-\- Downloaded archive checksum verified successfully.
-
-\- Dataset extracted under raw/cuad/CUAD\_v1/.
-
-\- Available data folders: full\_contract\_pdf, full\_contract\_txt, label\_group\_xlsx.
-
-\- Selected annotation categories:
-
-&#x20; 1. Governing Law
-
-&#x20; 2. Uncapped Liability (Group 5)
-
-\- CUAD code repository: https://github.com/TheAtticusProject/cuad
-
-\- Repository commit: 67faa0e6023b04fcaae6cc09497ab00e5d63a2a2
-
-\- Original dataset archive preserved.
-
-\- CUAD source files and annotations have not been modified.
-
-
-
-\## 9 December 2026 – PolicyGuard Reference Paper
-
-
-
-\- Paper: PolicyGuard
-
-\- Source: https://arxiv.org/abs/2606.32004
-
-\- Downloaded PDF: raw/references/PolicyGuard.pdf
-
-\- PDF size: 1,328,549 bytes
-
-\- PDF file signature verified.
-
-\- Original downloaded paper preserved without modification.
-
+Next step: phase D2, preprocess train and dev without touching `raw/`.
