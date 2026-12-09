@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Original datasets
+raw/
+
+# Model weights
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Temporary experiment outputs
+results/
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
