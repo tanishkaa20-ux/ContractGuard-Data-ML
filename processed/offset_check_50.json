@@ -1,0 +1,469 @@
+{
+  "seed": 42,
+  "total_evidence_spans_checked": 9569,
+  "total_mismatches": 0,
+  "whitespace_only_evidence_spans": [
+    {
+      "doc_id": "dev:582",
+      "atom_id": "nda-19",
+      "span_index": 68,
+      "start": 13736,
+      "end": 13737,
+      "repr": "' '"
+    }
+  ],
+  "random_sample_size": 50,
+  "sample_mismatches": 0,
+  "samples": [
+    {
+      "doc_id": "train:209",
+      "atom_id": "nda-16",
+      "span_index": 25,
+      "start": 3681,
+      "end": 4213,
+      "matched": true,
+      "preview": "Upon expiration or termination of this Agreement, unless otherwise promptly requ"
+    },
+    {
+      "doc_id": "train:115",
+      "atom_id": "nda-5",
+      "span_index": 29,
+      "start": 4025,
+      "end": 4076,
+      "matched": true,
+      "preview": "(a) those individuals within your organization who "
+    },
+    {
+      "doc_id": "train:374",
+      "atom_id": "nda-2",
+      "span_index": 12,
+      "start": 2114,
+      "end": 2511,
+      "matched": true,
+      "preview": "(d) Buyer will not utilize, now or at any time in the future, any trade secret(s"
+    },
+    {
+      "doc_id": "train:345",
+      "atom_id": "nda-13",
+      "span_index": 21,
+      "start": 3012,
+      "end": 3305,
+      "matched": true,
+      "preview": "(b) at the time of disclosure is, or thereafter becomes, available to the Recipi"
+    },
+    {
+      "doc_id": "train:327",
+      "atom_id": "nda-13",
+      "span_index": 33,
+      "start": 4985,
+      "end": 5144,
+      "matched": true,
+      "preview": "(b) is lawfully received by the Recipient from a third party, other than a suppl"
+    },
+    {
+      "doc_id": "train:245",
+      "atom_id": "nda-20",
+      "span_index": 24,
+      "start": 5790,
+      "end": 5839,
+      "matched": true,
+      "preview": "Notwithstanding anything to the contrary herein, "
+    },
+    {
+      "doc_id": "train:197",
+      "atom_id": "nda-12",
+      "span_index": 86,
+      "start": 15105,
+      "end": 15240,
+      "matched": true,
+      "preview": "(i) developing, making or marketing products or services that are or may be comp"
+    },
+    {
+      "doc_id": "dev:73",
+      "atom_id": "nda-15",
+      "span_index": 34,
+      "start": 9702,
+      "end": 9945,
+      "matched": true,
+      "preview": "By disclosing information to the Receiving Party, the Disclosing Party does not "
+    },
+    {
+      "doc_id": "train:182",
+      "atom_id": "nda-3",
+      "span_index": 11,
+      "start": 1719,
+      "end": 1943,
+      "matched": true,
+      "preview": "(b) disclosed by in any other manner and identified as confidential at the time "
+    },
+    {
+      "doc_id": "train:588",
+      "atom_id": "nda-13",
+      "span_index": 13,
+      "start": 2426,
+      "end": 2789,
+      "matched": true,
+      "preview": "(iii) becomes available to Vector on a nonconfidential basis from a source other"
+    },
+    {
+      "doc_id": "train:126",
+      "atom_id": "nda-12",
+      "span_index": 34,
+      "start": 5402,
+      "end": 5546,
+      "matched": true,
+      "preview": "(iv) is independently developed by Vendor without reliance upon any part of the "
+    },
+    {
+      "doc_id": "train:124",
+      "atom_id": "nda-2",
+      "span_index": 4,
+      "start": 780,
+      "end": 815,
+      "matched": true,
+      "preview": "1. Confidential Information means: "
+    },
+    {
+      "doc_id": "train:189",
+      "atom_id": "nda-20",
+      "span_index": 18,
+      "start": 2819,
+      "end": 3048,
+      "matched": true,
+      "preview": "4. Each party shall hold in trust and confidence and protect and treat as strict"
+    },
+    {
+      "doc_id": "train:324",
+      "atom_id": "nda-16",
+      "span_index": 55,
+      "start": 6278,
+      "end": 6712,
+      "matched": true,
+      "preview": "b. Upon any termination of this Agreement, Data Recipient shall return to WECC a"
+    },
+    {
+      "doc_id": "train:335",
+      "atom_id": "nda-2",
+      "span_index": 5,
+      "start": 809,
+      "end": 853,
+      "matched": true,
+      "preview": "(1) business plans, methods, and practices; "
+    },
+    {
+      "doc_id": "cal:599",
+      "atom_id": "nda-15",
+      "span_index": 14,
+      "start": 1232,
+      "end": 1374,
+      "matched": true,
+      "preview": "4. MSC recognizes that the Information is the sole property of Company, is confi"
+    },
+    {
+      "doc_id": "train:116",
+      "atom_id": "nda-2",
+      "span_index": 18,
+      "start": 1192,
+      "end": 1278,
+      "matched": true,
+      "preview": "(1) Confidential information for purposes of this agreement is any such informat"
+    },
+    {
+      "doc_id": "dev:440",
+      "atom_id": "nda-20",
+      "span_index": 31,
+      "start": 4894,
+      "end": 5198,
+      "matched": true,
+      "preview": "All other documents, memoranda, notes and other writings whatsoever prepared by "
+    },
+    {
+      "doc_id": "train:308",
+      "atom_id": "nda-4",
+      "span_index": 9,
+      "start": 910,
+      "end": 1039,
+      "matched": true,
+      "preview": "2. Each party agrees not to use the Confidential Information for any purpose wha"
+    },
+    {
+      "doc_id": "dev:73",
+      "atom_id": "nda-10",
+      "span_index": 46,
+      "start": 11689,
+      "end": 11781,
+      "matched": true,
+      "preview": "(B) that discussions or negotiations are taking place concerning a Possible Tran"
+    },
+    {
+      "doc_id": "train:587",
+      "atom_id": "nda-4",
+      "span_index": 41,
+      "start": 7047,
+      "end": 7297,
+      "matched": true,
+      "preview": "(ii) use any Proprietary Information for any unauthorized purpose, either during"
+    },
+    {
+      "doc_id": "train:326",
+      "atom_id": "nda-3",
+      "span_index": 13,
+      "start": 1008,
+      "end": 2167,
+      "matched": true,
+      "preview": "\"Confidential Information\" means any and all technical and non-technical informa"
+    },
+    {
+      "doc_id": "train:621",
+      "atom_id": "nda-5",
+      "span_index": 20,
+      "start": 3346,
+      "end": 3754,
+      "matched": true,
+      "preview": "(c) not to disclose any of the disclosing party\u2019s Confidential Information to an"
+    },
+    {
+      "doc_id": "train:377",
+      "atom_id": "nda-15",
+      "span_index": 31,
+      "start": 3028,
+      "end": 3292,
+      "matched": true,
+      "preview": "However, the foregoing does not give Recipient the right to disclose the financi"
+    },
+    {
+      "doc_id": "train:95",
+      "atom_id": "nda-1",
+      "span_index": 31,
+      "start": 2661,
+      "end": 2713,
+      "matched": true,
+      "preview": "5.1. technical, commercial or financial information;"
+    },
+    {
+      "doc_id": "train:264",
+      "atom_id": "nda-7",
+      "span_index": 25,
+      "start": 3225,
+      "end": 3458,
+      "matched": true,
+      "preview": "In such event the Company will use its reasonable endeavours to ensure that all "
+    },
+    {
+      "doc_id": "train:589",
+      "atom_id": "nda-4",
+      "span_index": 13,
+      "start": 2370,
+      "end": 2539,
+      "matched": true,
+      "preview": "(ii) will not use any Information other than in connection with the Transaction;"
+    },
+    {
+      "doc_id": "train:492",
+      "atom_id": "nda-4",
+      "span_index": 7,
+      "start": 1192,
+      "end": 1391,
+      "matched": true,
+      "preview": "Bach Party hereto agrees that this Proprietary Information constitutes commercia"
+    },
+    {
+      "doc_id": "train:377",
+      "atom_id": "nda-12",
+      "span_index": 15,
+      "start": 1545,
+      "end": 1586,
+      "matched": true,
+      "preview": "(2) Recipient independently develops; or "
+    },
+    {
+      "doc_id": "train:260",
+      "atom_id": "nda-7",
+      "span_index": 36,
+      "start": 2602,
+      "end": 2802,
+      "matched": true,
+      "preview": "The contractual partners may only disseminate copies of information, data and da"
+    },
+    {
+      "doc_id": "train:320",
+      "atom_id": "nda-11",
+      "span_index": 20,
+      "start": 2273,
+      "end": 2429,
+      "matched": true,
+      "preview": "3.2.1) Not to analyze, or have analyzed, any Sample in order to determine its ch"
+    },
+    {
+      "doc_id": "train:485",
+      "atom_id": "nda-8",
+      "span_index": 30,
+      "start": 6169,
+      "end": 6246,
+      "matched": true,
+      "preview": "(a) need (for securities law purposes) to make disclosures of information or "
+    },
+    {
+      "doc_id": "train:197",
+      "atom_id": "nda-7",
+      "span_index": 24,
+      "start": 3466,
+      "end": 3820,
+      "matched": true,
+      "preview": "(a) limit disclosure of any Confidential Information to its directors, officers,"
+    },
+    {
+      "doc_id": "train:189",
+      "atom_id": "nda-7",
+      "span_index": 18,
+      "start": 2819,
+      "end": 3048,
+      "matched": true,
+      "preview": "4. Each party shall hold in trust and confidence and protect and treat as strict"
+    },
+    {
+      "doc_id": "train:538",
+      "atom_id": "nda-13",
+      "span_index": 16,
+      "start": 2900,
+      "end": 3000,
+      "matched": true,
+      "preview": "The Confidential Information shall not include information that the Receiving Pa"
+    },
+    {
+      "doc_id": "train:193",
+      "atom_id": "nda-7",
+      "span_index": 22,
+      "start": 2938,
+      "end": 3025,
+      "matched": true,
+      "preview": "2. Subject to the provisions of Clauses 4 and 7 hereof, the Receiving Party unde"
+    },
+    {
+      "doc_id": "train:517",
+      "atom_id": "nda-13",
+      "span_index": 12,
+      "start": 1422,
+      "end": 1475,
+      "matched": true,
+      "preview": "d. is independently developed by the Receiving Party;"
+    },
+    {
+      "doc_id": "train:501",
+      "atom_id": "nda-15",
+      "span_index": 14,
+      "start": 2807,
+      "end": 2923,
+      "matched": true,
+      "preview": "Disclosing Party retains any and all proprietary and ownership rights it has in "
+    },
+    {
+      "doc_id": "train:362",
+      "atom_id": "nda-20",
+      "span_index": 57,
+      "start": 8613,
+      "end": 8770,
+      "matched": true,
+      "preview": "Within ten (10) days after any written request by the Disclosing Party, the Rece"
+    },
+    {
+      "doc_id": "train:139",
+      "atom_id": "nda-16",
+      "span_index": 25,
+      "start": 2765,
+      "end": 2833,
+      "matched": true,
+      "preview": "Agreed retention period: upon completion of assignment and invoicing"
+    },
+    {
+      "doc_id": "cal:119",
+      "atom_id": "nda-5",
+      "span_index": 17,
+      "start": 3725,
+      "end": 3823,
+      "matched": true,
+      "preview": "3. For the purposes of this Confidentiality and Non-Disclosure Undertaking, The "
+    },
+    {
+      "doc_id": "dev:61",
+      "atom_id": "nda-13",
+      "span_index": 25,
+      "start": 5360,
+      "end": 5381,
+      "matched": true,
+      "preview": "3. Company shall not "
+    },
+    {
+      "doc_id": "train:224",
+      "atom_id": "nda-8",
+      "span_index": 22,
+      "start": 5378,
+      "end": 5905,
+      "matched": true,
+      "preview": "(c) In the event that the receiving party is legally required to disclose any Co"
+    },
+    {
+      "doc_id": "train:536",
+      "atom_id": "nda-18",
+      "span_index": 72,
+      "start": 14576,
+      "end": 15357,
+      "matched": true,
+      "preview": "For one (1) year from the Effective Date, Receiving Party (including its subsidi"
+    },
+    {
+      "doc_id": "train:171",
+      "atom_id": "nda-7",
+      "span_index": 25,
+      "start": 1920,
+      "end": 2053,
+      "matched": true,
+      "preview": "No confidential information received may be supplied to a third party without th"
+    },
+    {
+      "doc_id": "dev:205",
+      "atom_id": "nda-15",
+      "span_index": 45,
+      "start": 5334,
+      "end": 5566,
+      "matched": true,
+      "preview": "3.1. As between the Disclosing Party and the Receiving Party, Confidential Infor"
+    },
+    {
+      "doc_id": "train:399",
+      "atom_id": "nda-20",
+      "span_index": 36,
+      "start": 5735,
+      "end": 6020,
+      "matched": true,
+      "preview": "Upon the Company's request, we shall promptly deliver to the Company or destroy "
+    },
+    {
+      "doc_id": "train:518",
+      "atom_id": "nda-17",
+      "span_index": 15,
+      "start": 2772,
+      "end": 2899,
+      "matched": true,
+      "preview": "3. Confidential Information shall not be reproduced in any form except as requir"
+    },
+    {
+      "doc_id": "dev:595",
+      "atom_id": "nda-7",
+      "span_index": 15,
+      "start": 1569,
+      "end": 2175,
+      "matched": true,
+      "preview": "The term \u201cRepresentatives\u201d includes, without limitation, FLIR Systems, Inc.\u2019s af"
+    },
+    {
+      "doc_id": "train:303",
+      "atom_id": "nda-17",
+      "span_index": 32,
+      "start": 3764,
+      "end": 3924,
+      "matched": true,
+      "preview": "2 Protection of Confidential Information: With respect to any Confidential Infor"
+    }
+  ]
+}

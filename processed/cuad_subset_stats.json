@@ -1,0 +1,16 @@
+{
+  "total_cuad_documents": 510,
+  "total_extracted_clauses": 1303,
+  "context_window_chars": 500,
+  "offset_mismatches": 0,
+  "clauses_by_category": {
+    "governing_law": 464,
+    "uncapped_liability": 167,
+    "cap_on_liability": 672
+  },
+  "documents_with_category": {
+    "governing_law": 437,
+    "uncapped_liability": 111,
+    "cap_on_liability": 275
+  }
+}

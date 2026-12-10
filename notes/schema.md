@@ -46,3 +46,15 @@ ContractNLI names are kept in the raw files. Exports use the shared words:
 | NotMentioned | Not mentioned |
 
 Offsets always refer to the original `text` string. Whitespace cleanup, if any, is stored beside the text. It must not move these offsets.
+
+## Backend alignment note
+
+This 8-field object is the Data & ML export core (Task Sheet 1, D0.4). Backend's full `Finding` model (Task Sheet 2, B1.2) adds engine-stage fields (`party`, `flag`, `severity`, `region`, `reason`, `failed_lock`, `search_log`, `locks`, `suggested_fix`, `fix_status`, `reviewer_state`) on top of these fields.
+
+## Sign-off
+
+| Role | Status | Date |
+| --- | --- | --- |
+| Data and ML Lead | Confirmed (baseline export format) | 9 December 2026 |
+| Backend Lead | Pending confirmation | — |
+| Frontend Lead | Pending confirmation | — |
